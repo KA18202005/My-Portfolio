@@ -1,14 +1,13 @@
 // ============================================================
 // portfolioData.js — Centralized configuration for Kavya Agarwal Portfolio
 // All external links, personal info, and content in one place.
-// Update this file to change any content across the entire site.
 // ============================================================
 
 export const personalInfo = {
   name: "Kavya Agarwal",
   firstName: "Kavya",
   brandName: "Kavya",
-  title: "AI Engineer & Full Stack Developer",
+  title: "AI/ML Engineer | Full Stack Developer",
   location: "Bhubaneswar, Odisha, India",
 
   phone: "+91 9897980281",
@@ -19,26 +18,24 @@ export const personalInfo = {
   },
 
   summary:
-    "Computer Science undergraduate at IIIT Bhubaneswar passionate about Artificial Intelligence, Full Stack Development, Machine Learning, and building intelligent applications using LangChain, LangGraph, RAG, and modern web technologies.",
+    "Computer Science undergraduate at IIIT Bhubaneswar building AI-powered and full-stack applications using LLMs, RAG, AI Agents, FastAPI, and Next.js. Solved 1400+ DSA problems with a 2000+ LeetCode Contest Rating and hands-on experience developing full-stack AI applications.",
 
   resumeUrl: "/Kavya_Agarwal_Resume.pdf",
 };
 
 export const socialLinks = {
   github: "https://github.com/KA18202005",
-
-  linkedin: "https://linkedin.com/in/kavya-agarwal-8939a8312",
-
+  linkedin: "https://linkedin.com/in/kavya-agarwal-8939a831",
   instagram: "https://instagram.com/_kavya.ag15_",
 };
 
 export const heroContent = {
   greeting: "Hi, I'm Kavya Agarwal",
 
-  titleHighlight: "AI Engineer & Full Stack Developer",
+  titleHighlight: "AI/ML Engineer | Full Stack Developer",
 
   subtitle:
-"Building AI-powered applications, RAG systems, Machine Learning solutions, and scalable Full Stack products using FastAPI, Next.js, Gemini, and modern web technologies.",
+    "Building AI-powered and full-stack applications using LLMs, RAG, AI Agents, FastAPI, Next.js, Gemini, and modern web technologies.",
 
   ctaPrimary: {
     text: "View My Work",
@@ -47,8 +44,7 @@ export const heroContent = {
 
   ctaSecondary: {
     text: "Contact Me",
-    href:
-      "mailto:kavyaag1617@gmail.com?subject=Let's Connect",
+    href: "mailto:kavyaag1617@gmail.com?subject=Let's Connect",
   },
 
   ctaResume: {
@@ -60,16 +56,22 @@ export const heroContent = {
 export const aboutContent = {
   heading: "Hello!",
 
-  bio: ` Hi, I'm <span class="text-black text-xl font-black tracking-wide uppercase">KAVYA AGARWAL</span>, a Computer Science undergraduate at IIIT Bhubaneswar passionate about Artificial Intelligence, Machine Learning, Agentic AI, Retrieval-Augmented Generation (RAG), and Full Stack Development.
+  bio: `
+    Hi, I'm <span class="text-black text-xl font-black tracking-wide uppercase">KAVYA AGARWAL</span>,
+    a Computer Science undergraduate at IIIT Bhubaneswar building AI-powered and full-stack applications.
 
-I enjoy building production-ready AI applications with FastAPI, Next.js, LangChain, LangGraph, vector databases, and modern cloud technologies. `,
+    I work with LLMs, Retrieval-Augmented Generation (RAG), AI Agents, FastAPI, Next.js,
+    vector databases, machine learning, and modern web technologies to turn ideas into
+    complete software products.
+  `,
 
   techStack: [
     "Generative AI",
+    "RAG",
     "LangChain",
+    "LangGraph",
     "FastAPI",
     "Next.js",
-    "Machine Learning",
   ],
 };
 
@@ -79,237 +81,293 @@ export const skillsContent = {
   heading: "From idea to intelligent application",
 
   description:
-    "I follow a structured engineering workflow to transform ideas into production-ready AI applications with modern Full Stack technologies.",
+    "I combine AI engineering and full-stack development to build complete applications, from backend APIs and databases to AI pipelines and user-facing interfaces.",
 
   cards: [
     {
       number: "01",
       title: "Understand the Problem",
-      text: "Every project begins with understanding the business problem, defining objectives, researching users, and planning an effective AI-driven solution.",
+      text:
+        "Start by understanding the problem, defining requirements, identifying users, and designing a practical solution.",
     },
 
     {
       number: "02",
-      title: "Design AI Architecture",
-      text: "I design scalable architectures using FastAPI, Next.js, vector databases, Retrieval-Augmented Generation (RAG), and Agentic AI workflows.",
+      title: "Design the Architecture",
+      text:
+        "Design application architecture using FastAPI, Next.js, databases, vector search, RAG pipelines, and AI workflows.",
     },
 
     {
       number: "03",
       title: "Build & Integrate",
-      text: "Developing robust backend APIs, responsive frontends, AI pipelines, authentication, databases, and seamless LLM integrations into a complete product.",
+      text:
+        "Develop backend APIs, responsive interfaces, authentication, databases, AI pipelines, and LLM integrations into complete products.",
     },
 
     {
       number: "04",
-      title: "Deploy & Optimize",
-      text: "Deploying applications on cloud platforms, optimizing performance, monitoring usage, and continuously improving the product based on feedback.",
+      title: "Deploy & Improve",
+      text:
+        "Deploy applications using modern cloud platforms, test functionality, improve reliability, and iterate based on feedback.",
     },
   ],
 
   endText: "Let's Build Something Amazing 🚀",
 };
 
-// Brand New Technical Skills Data
+// ============================================================
+// TECHNICAL SKILLS
+// ============================================================
+
 export const technicalSkills = {
   categories: [
     {
       title: "Programming Languages",
       skills: [
-        { name: "C++", level: 95 },
-        { name: "Python", level: 92 },
-        { name: "JavaScript", level: 90 },
-        { name: "C", level: 88 }
-      ]
+        { name: "C++" },
+        { name: "Python" },
+        { name: "C" },
+      ],
     },
 
     {
-      title: "Generative AI",
+      title: "Frontend",
       skills: [
-        { name: "LangChain", level: 92 },
-        { name: "LangGraph", level: 90 },
-        { name: "RAG", level: 92 },
-        { name: "Prompt Engineering", level: 90 },
-        { name: "Agentic AI", level: 88 },
-        { name: "MCP", level: 86 }
-      ]
+        { name: "Next.js" },
+        { name: "React.js" },
+        { name: "Tailwind CSS" },
+        { name: "HTML" },
+        { name: "CSS" },
+      ],
     },
 
     {
-      title: "Full Stack Development",
+      title: "Backend",
       skills: [
-        { name: "Next.js", level: 92 },
-        { name: "React.js", level: 90 },
-        { name: "FastAPI", level: 90 },
-        { name: "Flask", level: 84 },
-        { name: "Tailwind CSS", level: 92 },
-        { name: "Streamlit", level: 88 }
-      ]
+        { name: "FastAPI" },
+        { name: "Flask" },
+        { name: "Streamlit" },
+      ],
+    },
+
+    {
+      title: "AI / LLM Engineering",
+      skills: [
+        { name: "LangChain" },
+        { name: "LangGraph" },
+        { name: "Gemini" },
+        { name: "RAG" },
+        { name: "AI Agents" },
+        { name: "MCP" },
+      ],
     },
 
     {
       title: "Machine Learning",
       skills: [
-        { name: "Scikit-Learn", level: 90 },
-        { name: "PyTorch", level: 82 },
-        { name: "NLP", level: 88 },
-        { name: "Deep Learning", level: 82 }
-      ]
+        { name: "PyTorch" },
+        { name: "Scikit-learn" },
+        { name: "TensorFlow" },
+        { name: "NLP" },
+        { name: "Deep Learning" },
+      ],
     },
 
     {
-      title: "Databases",
+      title: "Databases & Vector Search",
       skills: [
-        { name: "MongoDB", level: 92 },
-        { name: "MySQL", level: 88 },
-        { name: "Qdrant Cloud", level: 90 },
-        { name: "ChromaDB", level: 88 },
-        { name: "FAISS", level: 85 }
-      ]
+        { name: "MongoDB Atlas" },
+        { name: "PostgreSQL" },
+        { name: "MySQL" },
+        { name: "Qdrant" },
+        { name: "ChromaDB" },
+        { name: "FAISS" },
+      ],
     },
 
     {
-      title: "Tools & Core CS",
+      title: "Cloud & Deployment",
       skills: [
-        { name: "Git & GitHub", level: 95 },
-        { name: "Docker", level: 82 },
-        { name: "VS Code", level: 98 },
-        { name: "DSA", level: 96 },
-        { name: "OOP", level: 92 },
-        { name: "DBMS", level: 90 }
-      ]
-    }
-  ]
+        { name: "Vercel" },
+        { name: "Railway" },
+        { name: "Render" },
+      ],
+    },
+
+    {
+      title: "Tools",
+      skills: [
+        { name: "Git" },
+        { name: "GitHub" },
+        { name: "Docker" },
+        { name: "Hugging Face" },
+        { name: "Ollama" },
+        { name: "VS Code" },
+        { name: "n8n" },
+      ],
+    },
+
+    {
+      title: "Core CS",
+      skills: [
+        { name: "Data Structures & Algorithms" },
+        { name: "OOP" },
+        { name: "DBMS" },
+        { name: "Operating Systems" },
+      ],
+    },
+  ],
 };
 
-// Brand New Leadership Data
+// ============================================================
+// LEADERSHIP
+// ============================================================
+
 export const leadershipList = [
   {
-    title: "Team Lead – Tata InnoVent Hackathon",
+    title: "Team Leader – Odoo Hackathon 2026",
     description:
-      "Leading the development of an AI-powered solution for the Tata InnoVent Hackathon. Responsible for system architecture, task planning, backend development, and coordinating the overall project execution.",
-    role: "Team Lead",
-    badge: "Leadership",
-  },
-
-  {
-    title: "Team Lead – Odoo Hackathon",
-    description:
-      "Leading a multidisciplinary team to design and build an innovative solution for the Odoo Hackathon while managing project planning, feature implementation, and team collaboration.",
-    role: "Team Lead",
-    badge: "Leadership",
-  },
-
-  {
-    title: "Open Source Contributor",
-    description:
-      "Actively contribute to open-source projects through GitHub by submitting pull requests, improving documentation, and collaborating with developers worldwide.",
-    role: "Contributor",
-    badge: "Open Source",
+      "Selected for the Final Round of Odoo Hackathon 2026 as Team Leader, leading a team of 3 to develop TransitOps, a transportation management solution.",
+    role: "Team Leader",
+    badge: "Hackathon",
   },
 
   {
     title: "Competitive Programmer",
     description:
-      "Solved 1000+ DSA problems across LeetCode and GeeksforGeeks while strengthening algorithmic thinking and problem-solving skills.",
+      "Solved 1400+ Data Structures & Algorithms problems across LeetCode and other coding platforms while achieving a 2000+ LeetCode Contest Rating.",
     role: "Problem Solver",
     badge: "DSA",
-  }
+  },
 ];
 
+// ============================================================
+// SOFT SKILLS
+// ============================================================
 
-// Brand New Soft Skills Data
 export const softSkillsList = [
-  { name: "Leadership", icon: "👑", desc: "Guiding teams, managing tasks, and driving project completion with shared vision." },
-  { name: "Public Speaking", icon: "🎤", desc: "Confident stage presence, anchoring summits, and delivering articulate technical ideas." },
-  { name: "Team Collaboration", icon: "🤝", desc: "Collaborating across fields, building racing carts, and engineering code in sync." },
-  { name: "Communication", icon: "💬", desc: "Clear, concise, and structured interactions in both business and technical contexts." },
-  { name: "Problem Solving", icon: "🧩", desc: "Breaking down complex engineering tasks into clean, logical, and modular pieces." },
-  { name: "Adaptability", icon: "🌟", desc: "Quick to pick up new frameworks like FastAPI, Spring Boot, or automation tools like n8n." },
-  { name: "Creativity", icon: "🎨", desc: "Blending cinematic aesthetics with software structure to build premium experiences." },
-  { name: "Time Management", icon: "⏰", desc: "Balancing B.Tech studies, event hosting, and developing robust software platforms." }
+  {
+    name: "Leadership",
+    icon: "👑",
+    desc: "Leading teams, coordinating tasks, and driving projects toward completion.",
+  },
+
+  {
+    name: "Problem Solving",
+    icon: "🧩",
+    desc: "Breaking complex engineering problems into structured and practical solutions.",
+  },
+
+  {
+    name: "Team Collaboration",
+    icon: "🤝",
+    desc: "Collaborating with teammates across development, integration, and project execution.",
+  },
+
+  {
+    name: "Communication",
+    icon: "💬",
+    desc: "Communicating technical ideas clearly and working effectively within teams.",
+  },
+
+  {
+    name: "Adaptability",
+    icon: "🌟",
+    desc: "Learning and applying new frameworks, AI tools, and engineering technologies.",
+  },
 ];
+
+// ============================================================
+// PROJECTS
+// ============================================================
 
 export const projects = [
   {
-    id: "memora",
+    id: "hostelhub",
     number: "01",
-    badge: "⭐ Flagship Project",
-    title: "Memora",
+    badge: "Featured Project",
+    title: "HostelHub",
 
     description:
-      "An AI-powered personal knowledge management system that transforms documents into an intelligent second brain. Memora supports PDF ingestion, semantic search, Retrieval-Augmented Generation (RAG), Knowledge Graph visualization, AI-generated quizzes, revision planning, and retention prediction to help users learn and retain knowledge efficiently.",
+      "An AI-powered hostel maintenance and campus management platform with role-based workflows for students, maintenance staff, and administrators. Supports complaint management, AI-based classification and duplicate detection, notifications, announcements, and automated staff assignment.",
 
     techTags: [
       "Next.js",
       "FastAPI",
+      "PostgreSQL",
       "Gemini",
-      "LangChain",
-      "MongoDB",
-      "ChromaDB",
+      "SQLModel",
+      "Alembic",
+      "JWT",
+      "RBAC",
+    ],
+
+    links: {
+      github: "https://github.com/KA18202005/HostelHub",
+      demo: "https://hostelhub-livid.vercel.app",
+    },
+
+    isFlagship: true,
+  },
+
+  {
+    id: "memora",
+    number: "02",
+    badge: "⭐ Flagship Project",
+    title: "Memora",
+
+    description:
+      "An AI-powered knowledge management platform using RAG for semantic search and document-based question answering. Memora supports PDF processing, embeddings, vector search, knowledge graph visualization, revision recommendations, and retention analytics.",
+
+    techTags: [
+      "Next.js",
+      "FastAPI",
+      "MongoDB Atlas",
+      "Qdrant",
+      "Gemini",
+      "RAG",
+      "Knowledge Graph",
       "Machine Learning",
-      "RAG"
     ],
 
     links: {
       github: "https://github.com/KA18202005/Memora",
-      demo: "https://memora-sigma-six.vercel.app/"
+      demo: "https://memora-sigma-six.vercel.app/",
     },
 
-    isFlagship: true
+    isFlagship: true,
   },
 
   {
     id: "interview-ai",
-
-    number: "02",
-
-    title: "Interview AI",
+    number: "03",
+    badge: "AI Application",
+    title: "InterviewAI",
 
     description:
-      "An AI-powered interview preparation platform that analyzes resumes, matches them against job descriptions, generates ATS scores, conducts mock interviews, and creates personalized career roadmaps using Google's Gemini AI.",
+      "An AI-powered interview preparation platform with resume analysis, ATS scoring, AI mock interviews, personalized interview feedback, career insights, learning recommendations, dashboard analytics, and PDF report generation.",
 
     techTags: [
-      "React",
+      "Next.js",
       "FastAPI",
+      "MongoDB Atlas",
       "Gemini",
-      "MongoDB",
-      "Tailwind CSS"
+      "JWT",
     ],
 
     links: {
       github: "https://github.com/KA18202005/InterviewAI",
-      demo: "https://interview-ai-chi-self.vercel.app/"
+      demo: "https://interview-ai-chi-self.vercel.app/",
     },
 
-    isFlagship: false
+    isFlagship: false,
   },
-
-  {
-    id: "resume-expert",
-
-    number: "03",
-
-    title: "AI Resume Expert",
-
-    description:
-      "A resume analysis platform powered by Gemini AI that evaluates resumes against job descriptions, generates ATS scores, identifies missing skills, and provides personalized improvement suggestions.",
-
-    techTags: [
-      "Python",
-      "Streamlit",
-      "Gemini",
-      "PyMuPDF"
-    ],
-
-    links: {
-      github: "https://github.com/KA18202005/Resume-ATS",
-      demo: "https://resume-ats-kavya.streamlit.app/"
-    },
-
-    isFlagship: false
-  }
 ];
+
+// ============================================================
+// CERTIFICATIONS
+// ============================================================
 
 export const certificates = {
   featured: [
@@ -318,21 +376,25 @@ export const certificates = {
       issuer: "Stanford University",
       icon: "🧠",
     },
+
     {
       name: "Supervised Machine Learning: Regression & Classification",
       issuer: "DeepLearning.AI & Stanford University",
       icon: "📈",
     },
+
     {
       name: "Advanced Learning Algorithms",
       issuer: "DeepLearning.AI",
       icon: "🤖",
     },
+
     {
       name: "Unsupervised Learning, Recommenders & Reinforcement Learning",
       issuer: "DeepLearning.AI & Stanford University",
       icon: "🎯",
     },
+
     {
       name: "Google Certifications",
       issuer: "Google",
@@ -344,13 +406,17 @@ export const certificates = {
     "https://www.linkedin.com/in/kavya-agarwal-8939a8312/details/certifications/",
 };
 
+// ============================================================
+// ACHIEVEMENTS
+// ============================================================
+
 export const achievements = [
   {
     icon: "🏆",
-    value: "1000+",
+    value: "1400+",
     title: "DSA Problems Solved",
     description:
-      "Solved 1000+ coding problems across LeetCode, GeeksforGeeks, CodeStudio, and other platforms.",
+      "Solved 1400+ Data Structures & Algorithms problems across LeetCode and other coding platforms.",
   },
 
   {
@@ -358,52 +424,67 @@ export const achievements = [
     value: "2000+",
     title: "LeetCode Contest Rating",
     description:
-      "Achieved a 2000+ contest rating by consistently participating in competitive programming contests.",
+      "Achieved a 2000+ LeetCode Contest Rating.",
   },
 
   {
     icon: "🎓",
     value: "8.77",
-    title: "Current CGPA",
+    title: "CGPA",
     description:
-      "Maintaining an excellent academic record in Computer Science Engineering at IIIT Bhubaneswar.",
+      "Current CGPA in Computer Science Engineering at IIIT Bhubaneswar.",
   },
 
   {
-    icon: "🤖",
-    value: "3+",
-    title: "Production AI Projects",
+    icon: "🏆",
+    value: "Finalist",
+    title: "Odoo Hackathon 2026",
     description:
-      "Built and deployed full-stack AI applications including Memora, Interview AI, and AI Resume Expert.",
+      "Selected for the Final Round of Odoo Hackathon 2026 as Team Leader with a team of 3.",
   },
 ];
 
+// ============================================================
+// EDUCATION
+// ============================================================
+
 export const education = {
   degree: "B.Tech – Computer Science & Engineering",
-  institution: "International Institute of Information Technology, Bhubaneswar",
+  institution:
+    "International Institute of Information Technology, Bhubaneswar",
   cgpa: "8.77",
   graduation: "2028",
   twelfth: "12th Science – 96%",
   tenth: "10th CBSE – 93.8%",
 };
 
+// ============================================================
+// FOOTER
+// ============================================================
+
 export const footerContent = {
   taglines: [
-    "AI Engineer",
-    "Generative AI • Machine Learning • Full Stack",
-    "Building Intelligent Applications",
+    "AI/ML Engineer",
+    "Full Stack Developer",
+    "Generative AI • RAG • AI Agents",
   ],
 
-  credential:
-    "B.Tech CSE • CGPA 8.77 • IIIT Bhubaneswar",
+  credential: "B.Tech CSE • CGPA 8.77 • IIIT Bhubaneswar",
 
   copyright: `© ${new Date().getFullYear()} Kavya Agarwal • Built with React & Vite`,
 };
 
-// EmailJS Configuration
-// Will read directly from environment variables in Vite (starting with VITE_)
+// ============================================================
+// EMAILJS CONFIGURATION
+// ============================================================
+
 export const emailjsConfig = {
-  serviceId: import.meta.env.VITE_EMAILJS_SERVICE_ID || "YOUR_EMAILJS_SERVICE_ID",
-  templateId: import.meta.env.VITE_EMAILJS_TEMPLATE_ID || "YOUR_EMAILJS_TEMPLATE_ID",
-  publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY || "YOUR_EMAILJS_PUBLIC_KEY",
+  serviceId:
+    import.meta.env.VITE_EMAILJS_SERVICE_ID || "YOUR_EMAILJS_SERVICE_ID",
+
+  templateId:
+    import.meta.env.VITE_EMAILJS_TEMPLATE_ID || "YOUR_EMAILJS_TEMPLATE_ID",
+
+  publicKey:
+    import.meta.env.VITE_EMAILJS_PUBLIC_KEY || "YOUR_EMAILJS_PUBLIC_KEY",
 };
